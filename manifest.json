@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "IAC - Instagram I am cold",
-  "version": "1.4.0",
+  "version": "0.0.1",
   "minimum_chrome_version": "111",
   "description": "Navigate Instagram with Xbox, PlayStation (DS4/DualSense), or DirectInput controllers across Reels, Home, Explore, Profile, Comments, Share, and DMs.",
   "permissions": ["storage", "declarativeNetRequestWithHostAccess"],

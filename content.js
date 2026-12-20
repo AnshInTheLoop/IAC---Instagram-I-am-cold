@@ -1,4 +1,4 @@
-/* IAC — Instagram I am cold (v1.4) — runs in the page's own JS world.
+/* IAC — Instagram I am cold (v0.0.1) — runs in the page's own JS world.
  *
  * Full Instagram gamepad control (Xbox, PlayStation & DirectInput controllers)
  * across Reels, Home feed, Explore, Profile, Post modals, Comments, Share, and Direct Messages.
