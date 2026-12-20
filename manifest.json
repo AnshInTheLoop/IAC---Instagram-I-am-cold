@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "IAC - Instagram I am cold",
+  "version": "1.4.0",
+  "minimum_chrome_version": "111",
+  "description": "Navigate Instagram with Xbox, PlayStation (DS4/DualSense), or DirectInput controllers across Reels, Home, Explore, Profile, Comments, Share, and DMs.",
+  "permissions": ["storage", "declarativeNetRequestWithHostAccess"],
+  "host_permissions": ["https://www.instagram.com/*"],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "allow_gamepad",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["bridge.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ],
+  "action": {
+    "default_title": "IAC - Instagram I am cold",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

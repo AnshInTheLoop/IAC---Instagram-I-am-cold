@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "responseHeaders": [
+        {
+          "header": "permissions-policy",
+          "operation": "append",
+          "value": "gamepad=(self)"
+        }
+      ]
+    },
+    "condition": {
+      "urlFilter": "|https://www.instagram.com/",
+      "resourceTypes": ["main_frame", "sub_frame"]
+    }
+  }
+]
